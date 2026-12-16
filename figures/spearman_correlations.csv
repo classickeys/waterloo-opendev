@@ -1,0 +1,5 @@
+feature,comments,comments_human,comments_excluding_ci
+patch_sets,0.685,0.586,0.6
+lines_changed,0.419,0.397,0.404
+files_changed,0.35,0.319,0.324
+days_open,0.512,0.438,0.439

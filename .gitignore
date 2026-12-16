@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Resumable download cache (can be rebuilt by rerunning the script)
+.cache/
+
+# Local settings and secrets
+.env
+
+# OS files
+.DS_Store
