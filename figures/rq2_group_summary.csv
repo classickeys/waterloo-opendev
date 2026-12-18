@@ -1,0 +1,10 @@
+subset,group,changes,lines_median,lines_q1,lines_q3,files_median,primary_median,primary_mean,human_median,human_mean,primary_total,human_total,ai_total,zero_primary
+all,human,3491,37.0,8.0,135.0,2.0,2.0,5.69,2.0,5.54,19847,19336,511,454
+all,release and proposal bots,422,2.0,2.0,2.0,1.0,1.0,1.5,1.0,1.5,631,631,0,7
+all,coding agent,289,343.0,116.0,758.0,5.0,5.0,6.71,1.0,1.24,1938,359,1579,0
+merged,human,2866,38.0,8.0,135.0,2.0,2.0,6.21,2.0,6.06,17799,17366,433,117
+merged,release and proposal bots,415,2.0,2.0,2.0,1.0,1.0,1.5,1.0,1.5,623,623,0,2
+merged,coding agent,273,349.0,127.0,772.0,5.0,5.0,6.86,1.0,1.3,1872,356,1516,0
+abandoned,human,625,32.0,6.0,131.0,2.0,0.0,3.28,0.0,3.15,2048,1970,78,337
+abandoned,release and proposal bots,7,2.0,2.0,725.0,1.0,0.0,1.14,0.0,1.14,8,8,0,5
+abandoned,coding agent,16,206.5,65.0,499.0,4.0,2.5,4.12,0.0,0.19,66,3,63,0

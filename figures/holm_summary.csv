@@ -1,0 +1,10 @@
+family,tests,sig_raw,sig_holm_table,sig_holm_global
+RQ1 Spearman correlations,24,24,24,23
+RQ2 change-level Mann-Whitney U,36,29,27,25
+RQ2 Spearman correlations,36,27,19,19
+RQ2 commit-level Mann-Whitney U by subgroup,18,15,15,14
+RQ2 commit-level Mann-Whitney U by bot account,3,3,3,3
+"RQ3 iterative reviews, Mann-Whitney U",15,15,15,15
+"RQ3 patch sets, Spearman",22,17,17,16
+"RQ3 days open, Spearman",35,30,30,30
+"RQ3 merged vs abandoned, Mann-Whitney U",32,25,16,16

@@ -1,0 +1,4 @@
+rq,family,account,stat,desc,n_1,n_2,median_1,median_2,U,p,cliffs_delta,magnitude,p_holm_table,p_holm_global
+RQ2,RQ2 commit-level Mann-Whitney U by bot account,Sword Nimi [coding agent],0.5084907971196053,"all patch sets, Sword Nimi [coding agent] vs human, lines changed",835,10683,490.0,94.0,6728099.0,1.1540857313062054e-132,0.5084907971196053,large,2.308171462612411e-132,2.13505860291648e-130
+RQ2,RQ2 commit-level Mann-Whitney U by bot account,OpenStack Release Bot,-0.9056262726878799,"all patch sets, OpenStack Release Bot vs human, lines changed",329,10683,2.0,94.0,165848.0,7.916851103669585e-173,-0.9056262726878799,large,2.3750553311008756e-172,1.567536518526578e-170
+RQ2,RQ2 commit-level Mann-Whitney U by bot account,OpenStack Proposal Bot,-0.6156854868066606,"all patch sets, OpenStack Proposal Bot vs human, lines changed",144,10683,2.0,94.0,295605.5,5.094189903642286e-37,-0.6156854868066606,large,5.094189903642286e-37,7.080923966062777e-35

@@ -1,0 +1,25 @@
+rq,family,subset,feature,target,n,stat,p,desc,p_holm_table,p_holm_global
+RQ1,RQ1 Spearman correlations,all,patch sets,primary comments,4202,0.5369929850580447,0.0,"all, patch sets against primary comments",0.0,0.0
+RQ1,RQ1 Spearman correlations,all,patch sets,human comments,4202,0.4698552291623854,8.374395190352455e-230,"all, patch sets against human comments",1.84236694187754e-228,1.7921205707354254e-227
+RQ1,RQ1 Spearman correlations,merged,patch sets,primary comments,3554,0.5733488247356076,8.68546640201285e-310,"merged, patch sets against primary comments",1.997657272462955e-308,1.9021171420408136e-307
+RQ1,RQ1 Spearman correlations,merged,patch sets,human comments,3554,0.4963097659429612,2.0472921556667755e-220,"merged, patch sets against human comments",4.2993135269002285e-219,4.299313526900228e-218
+RQ1,RQ1 Spearman correlations,abandoned,patch sets,primary comments,648,0.4564419321696708,1.1558341944418383e-34,"abandoned, patch sets against primary comments",1.1558341944418384e-33,1.5603761624964818e-32
+RQ1,RQ1 Spearman correlations,abandoned,patch sets,human comments,648,0.43186863928547536,7.981876638980067e-31,"abandoned, patch sets against human comments",7.18368897508206e-30,1.0057164565114884e-28
+RQ1,RQ1 Spearman correlations,all,lines changed,primary comments,4202,0.3369629102349834,4.385180721632221e-112,"all, lines changed against primary comments",7.016289154611554e-111,7.717918070072709e-110
+RQ1,RQ1 Spearman correlations,all,lines changed,human comments,4202,0.2069572672410788,7.046037297863533e-42,"all, lines changed against human comments",7.750641027649887e-41,1.0075833335944853e-39
+RQ1,RQ1 Spearman correlations,merged,lines changed,primary comments,3554,0.3874717349541249,1.1583471391699015e-127,"merged, lines changed against primary comments",2.0850248505058225e-126,2.1313587360726188e-125
+RQ1,RQ1 Spearman correlations,merged,lines changed,human comments,3554,0.23571501051229535,4.5776167772323114e-46,"merged, lines changed against human comments",5.493140132678774e-45,6.591768159214528e-44
+RQ1,RQ1 Spearman correlations,abandoned,lines changed,primary comments,648,0.19115072340689265,9.497366434678197e-07,"abandoned, lines changed against primary comments",3.798946573871279e-06,7.123024826008647e-05
+RQ1,RQ1 Spearman correlations,abandoned,lines changed,human comments,648,0.13228322547017746,0.0007362133072688788,"abandoned, lines changed against human comments",0.0014724266145377577,0.045645225050670486
+RQ1,RQ1 Spearman correlations,all,files changed,primary comments,4202,0.271382246321728,7.669913224991586e-72,"all, files changed against primary comments",9.970887192489061e-71,1.2195162027736622e-69
+RQ1,RQ1 Spearman correlations,all,files changed,human comments,4202,0.17253863092377017,1.9380339484376452e-29,"all, files changed against human comments",1.5504271587501162e-28,2.325640738125174e-27
+RQ1,RQ1 Spearman correlations,merged,files changed,primary comments,3554,0.3006918720990915,3.5686403040700487e-75,"merged, files changed against primary comments",4.996096425698068e-74,5.709824486512078e-73
+RQ1,RQ1 Spearman correlations,merged,files changed,human comments,3554,0.18490322771490453,1.0583608886326889e-28,"merged, files changed against human comments",7.408526220428822e-28,1.2488658485865729e-26
+RQ1,RQ1 Spearman correlations,abandoned,files changed,primary comments,648,0.1393274531185549,0.00037480806964729674,"abandoned, files changed against primary comments",0.0011244242089418902,0.023612908387779696
+RQ1,RQ1 Spearman correlations,abandoned,files changed,human comments,648,0.08896113083505719,0.023531088395016598,"abandoned, files changed against human comments",0.023531088395016598,0.9883057125906971
+RQ1,RQ1 Spearman correlations,all,days open,primary comments,4202,0.30779580823843977,6.711093438063408e-93,"all, days open against primary comments",1.0066640157095112e-91,1.1140415107185257e-90
+RQ1,RQ1 Spearman correlations,all,days open,human comments,4202,0.3858233669050604,3.204551996299451e-149,"all, days open against human comments",6.0886487929689575e-148,6.056603273005963e-147
+RQ1,RQ1 Spearman correlations,merged,days open,primary comments,3554,0.3650690507875333,1.7392866668850633e-112,"merged, days open against primary comments",2.9567873337046076e-111,3.113323133724263e-110
+RQ1,RQ1 Spearman correlations,merged,days open,human comments,3554,0.4717773331209337,1.8329440118518362e-196,"merged, days open against human comments",3.665888023703673e-195,3.7208763440592274e-194
+RQ1,RQ1 Spearman correlations,abandoned,days open,primary comments,648,0.3410159823937515,4.1369741832323004e-19,"abandoned, days open against primary comments",2.06848709161615e-18,4.1783439250646236e-17
+RQ1,RQ1 Spearman correlations,abandoned,days open,human comments,648,0.3642726585095884,9.131260951070517e-22,"abandoned, days open against human comments",5.4787565706423096e-21,9.861761827156158e-20

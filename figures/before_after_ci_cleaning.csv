@@ -1,0 +1,5 @@
+stage,changes,comments,mean,median,p90,max,zero_changes,zero_pct
+"All comments, including CI messages",4202,54596,12.99,7,25,895,58,1.4
+Without CI messages,4202,25375,6.04,2,13,415,374,8.9
+Without CI messages and inline linters,4202,24750,5.89,2,13,415,384,9.1
+"Without CI messages, inline linters and bare CI triggers (primary count)",4202,22416,5.33,2,12,415,461,11.0
